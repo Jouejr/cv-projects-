@@ -1,0 +1,8 @@
+# core
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+# tests
+pytest>=7.0
+# OPTIONAL - OCR stretch goal (also needs the Tesseract binary installed)
+# pytesseract>=0.3.10
