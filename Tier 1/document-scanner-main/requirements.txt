@@ -1,0 +1,7 @@
+opencv-python==5.0.0.93
+numpy==2.5.3
+Pillow==13.0.0
+pypdf==6.17.0
+pytesseract==0.3.13
+gradio==6.33.0
+pytest==9.1.1
