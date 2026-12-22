@@ -1,0 +1,29 @@
+{
+  "crop": "Tomato",
+  "crop_keyword": "tomato",
+  "hf_dataset": "mohanty/PlantVillage",
+  "hf_config": "color",
+  "max_per_class": 1000,
+  "classes": [
+    {"name": "Tomato___Bacterial_spot",          "pattern": "bacterial_spot",         "display": "Bacterial spot",
+     "note": "Bacterial. Often managed by removing infected leaves, avoiding overhead watering and using copper sprays - confirm with an agronomist."},
+    {"name": "Tomato___Early_blight",            "pattern": "early_blight",           "display": "Early blight",
+     "note": "Fungal (Alternaria). Commonly managed with crop rotation, removing lower leaves and fungicides - confirm locally."},
+    {"name": "Tomato___Late_blight",             "pattern": "late_blight",            "display": "Late blight",
+     "note": "Oomycete (Phytophthora). Can spread very fast in cool, wet weather - seek expert advice quickly."},
+    {"name": "Tomato___Leaf_Mold",               "pattern": "leaf_mold|mold_leaf",    "display": "Leaf mold",
+     "note": "Fungal; favoured by high humidity, typical in greenhouses. Ventilation usually helps."},
+    {"name": "Tomato___Septoria_leaf_spot",      "pattern": "septoria",               "display": "Septoria leaf spot",
+     "note": "Fungal. Small spots with dark borders; removing infected leaves and keeping foliage dry are common measures."},
+    {"name": "Tomato___Spider_mites",            "pattern": "spider_mite",            "display": "Spider mites (two-spotted)",
+     "note": "Pest, not a pathogen. Check the leaf underside for mites and webbing."},
+    {"name": "Tomato___Target_Spot",             "pattern": "target_spot",            "display": "Target spot",
+     "note": "Fungal (Corynespora). Concentric-ring lesions; easily confused with early blight."},
+    {"name": "Tomato___Yellow_Leaf_Curl_Virus",  "pattern": "yellow_leaf_curl|yellow_virus", "display": "Yellow leaf curl virus",
+     "note": "Viral, spread by whiteflies. No cure for infected plants; vector control is the usual focus."},
+    {"name": "Tomato___Mosaic_virus",            "pattern": "mosaic",                 "display": "Mosaic virus",
+     "note": "Viral; spread mechanically (hands, tools). Sanitation is the usual focus."},
+    {"name": "Tomato___healthy",                 "pattern": "healthy|^tomato_leaf$",  "display": "Healthy",
+     "note": "No disease pattern detected by the model."}
+  ]
+}

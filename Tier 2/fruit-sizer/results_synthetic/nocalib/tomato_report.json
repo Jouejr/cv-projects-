@@ -1,0 +1,41 @@
+{
+  "data": "synthetic, NO calibration file",
+  "calibration": "approximate",
+  "results": {
+    "homography|grabcut|spheroid": {
+      "gt_fruit": 79,
+      "pred_fruit": 79,
+      "matched": 79,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 0.8258403365388457,
+        "bias_mm": -0.6018417303655127,
+        "RMSE_mm": 1.0683422031253365,
+        "MAPE_%": 1.2020826203877888,
+        "max_abs_mm": 3.2990960224140053,
+        "within_1mm_%": 74.68354430379746,
+        "within_2mm_%": 92.40506329113924
+      },
+      "width": {
+        "MAE_mm": 1.1412147236939603,
+        "bias_mm": -1.0661022076408104,
+        "RMSE_mm": 1.4956923283596357,
+        "MAPE_%": 1.8403890148239332,
+        "max_abs_mm": 3.7779834311429425,
+        "within_1mm_%": 51.89873417721519,
+        "within_2mm_%": 82.27848101265823
+      },
+      "size_class_acc_%": 89.87341772151899,
+      "segmentation": {
+        "per_fruit_IoU": 0.9904376680650372,
+        "per_fruit_Dice": 0.9951945091197713,
+        "boundary_F1_1mm": 1.0,
+        "n": 79,
+        "image_fg_IoU": 0.9906178625673497,
+        "image_fg_Dice": 0.9952864967176474
+      }
+    }
+  }
+}

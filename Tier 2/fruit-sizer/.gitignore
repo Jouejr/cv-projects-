@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results/
+eval/
+demo_output/
+synthetic/
+targets/
+calib/*.npz
+models/
+.venv/
+.DS_Store

@@ -1,0 +1,73 @@
+image,item,gt_length_mm,pred_length_mm,err_length_mm,gt_width_mm,pred_width_mm,err_width_mm,iou,gt_stage,pred_stage
+scene_00.jpg,1,73.15,74.99,1.84,72.18,72.66,0.48,0.9908,Partial blush,Partial blush
+scene_00.jpg,3,78.63,79.77,1.14,76.25,77.64,1.39,0.9898,Blushed,Blushed
+scene_00.jpg,4,82.25,82.94,0.69,79.88,80.58,0.7,0.9942,Green,Green
+scene_00.jpg,2,82.32,83.36,1.04,78.42,79.67,1.25,0.9886,Green,Green
+scene_01.jpg,4,81.89,95.05,13.16,78.23,79.81,1.58,0.9910,Blushed,Blushed
+scene_01.jpg,2,81.92,89.04,7.12,78.11,81.45,3.34,0.9896,Green,Green
+scene_01.jpg,1,87.34,89.21,1.87,83.39,84.33,0.94,0.9912,Full red,Blushed
+scene_01.jpg,3,69.69,70.31,0.62,66.49,67.97,1.48,0.9865,Blushed,Blushed
+scene_02.jpg,4,89.73,90.06,0.33,86.57,86.33,-0.24,0.9905,Blushed,Blushed
+scene_02.jpg,1,63.93,64.65,0.72,62.27,63.33,1.06,0.9870,Partial blush,Partial blush
+scene_02.jpg,3,77.75,81.18,3.43,76.67,76.4,-0.27,0.9872,Blushed,Blushed
+scene_02.jpg,2,70.48,71.4,0.92,70.19,69.78,-0.41,0.9923,Partial blush,Partial blush
+scene_03.jpg,4,60.74,63.95,3.21,58.5,59.08,0.58,0.9805,Blushed,Blushed
+scene_03.jpg,1,81.71,82.24,0.53,77.73,78.6,0.87,0.9882,Full red,Full red
+scene_03.jpg,2,77.89,82.21,4.32,73.75,74.04,0.29,0.9876,Full red,Full red
+scene_03.jpg,3,92.44,96.37,3.93,89.34,92.23,2.89,0.9885,Partial blush,Partial blush
+scene_04.jpg,4,79.7,85.01,5.31,77.3,78.38,1.08,0.9912,Green,Green
+scene_04.jpg,2,91.97,95.3,3.33,86.97,88.88,1.91,0.9915,Full red,Blushed
+scene_04.jpg,1,68.94,73.06,4.12,66.98,68.52,1.54,0.9899,Blushed,Partial blush
+scene_04.jpg,3,67.65,69.14,1.49,66.64,67.24,0.6,0.9847,Partial blush,Partial blush
+scene_05.jpg,2,59.8,66.86,7.06,58.08,58.86,0.78,0.9942,Green,Green
+scene_05.jpg,1,77.75,79.66,1.91,73.6,76.34,2.74,0.9907,Blushed,Blushed
+scene_05.jpg,3,67.75,70.85,3.1,67.35,67.63,0.28,0.9934,Partial blush,Partial blush
+scene_06.jpg,2,67.09,72.44,5.35,66.97,67.32,0.35,0.9924,Green,Green
+scene_06.jpg,3,61.37,71.16,9.79,59.71,61.3,1.59,0.9849,Blushed,Partial blush
+scene_06.jpg,1,84.04,91.16,7.12,83.22,82.98,-0.24,0.9928,Partial blush,Partial blush
+scene_06.jpg,4,64.68,68.61,3.93,61.17,61.57,0.4,0.9915,Partial blush,Partial blush
+scene_07.jpg,1,89.71,101.87,12.16,85.16,86.26,1.1,0.9891,Green,Green
+scene_07.jpg,2,75.88,80.39,4.51,73.61,75.54,1.93,0.9910,Full red,Blushed
+scene_07.jpg,3,78.32,83.95,5.63,77.63,77.4,-0.23,0.9872,Partial blush,Partial blush
+scene_08.jpg,3,71.28,82.05,10.77,69.33,69.97,0.64,0.9887,Blushed,Blushed
+scene_08.jpg,2,72.86,78.86,6.0,71.4,73.81,2.41,0.9902,Partial blush,Partial blush
+scene_08.jpg,1,81.3,90.1,8.8,77.39,77.35,-0.04,0.9923,Partial blush,Partial blush
+scene_08.jpg,4,66.58,70.3,3.72,65.37,65.99,0.62,0.9914,Full red,Blushed
+scene_09.jpg,2,88.58,91.52,2.94,86.86,87.31,0.45,0.9916,Partial blush,Partial blush
+scene_09.jpg,1,65.89,75.99,10.1,64.54,65.13,0.59,0.9873,Full red,Full red
+scene_09.jpg,3,63.09,65.42,2.33,61.17,62.03,0.86,0.9931,Green,Green
+scene_10.jpg,2,65.99,82.35,16.36,65.38,66.11,0.73,0.9859,Green,Green
+scene_10.jpg,3,70.88,81.24,10.36,69.99,70.28,0.29,0.9906,Partial blush,Partial blush
+scene_10.jpg,1,72.36,75.45,3.09,70.14,71.49,1.35,0.9865,Full red,Blushed
+scene_11.jpg,2,75.23,76.37,1.14,74.37,74.19,-0.18,0.9889,Full red,Blushed
+scene_11.jpg,3,71.27,72.14,0.87,68.15,68.5,0.35,0.9922,Blushed,Blushed
+scene_11.jpg,1,73.01,75.23,2.22,70.31,71.17,0.86,0.9879,Partial blush,Partial blush
+scene_12.jpg,1,70.95,86.04,15.09,70.87,70.76,-0.11,0.9894,Full red,Blushed
+scene_12.jpg,2,83.21,88.96,5.75,79.93,81.79,1.86,0.9911,Green,Green
+scene_12.jpg,3,67.61,73.45,5.84,64.05,65.62,1.57,0.9916,Full red,Blushed
+scene_12.jpg,4,59.51,62.17,2.66,59.03,59.98,0.95,0.9900,Partial blush,Partial blush
+scene_13.jpg,2,79.21,94.65,15.44,77.66,78.9,1.24,0.9903,Partial blush,Green
+scene_13.jpg,3,68.75,74.2,5.45,68.43,68.7,0.27,0.9930,Full red,Blushed
+scene_13.jpg,4,72.41,85.93,13.52,70.16,71.34,1.18,0.9919,Partial blush,Green
+scene_13.jpg,1,76.14,80.26,4.12,73.23,75.73,2.5,0.9913,Full red,Blushed
+scene_14.jpg,4,81.58,88.07,6.49,78.54,78.65,0.11,0.9918,Partial blush,Partial blush
+scene_14.jpg,1,89.0,94.76,5.76,87.81,87.42,-0.39,0.9896,Blushed,Blushed
+scene_14.jpg,2,61.4,65.91,4.51,59.46,61.14,1.68,0.9807,Green,Green
+scene_14.jpg,3,76.91,87.93,11.02,74.38,74.42,0.04,0.9889,Partial blush,Partial blush
+scene_15.jpg,3,89.15,90.3,1.15,86.29,87.35,1.06,0.9903,Partial blush,Partial blush
+scene_15.jpg,1,64.58,66.04,1.46,63.98,64.76,0.78,0.9905,Partial blush,Partial blush
+scene_15.jpg,2,70.81,78.23,7.42,69.63,70.32,0.69,0.9887,Green,Green
+scene_16.jpg,3,75.0,79.91,4.91,74.99,74.99,-0.0,0.9920,Green,Green
+scene_16.jpg,1,88.02,99.8,11.78,84.7,84.78,0.08,0.9920,Blushed,Partial blush
+scene_16.jpg,2,69.62,77.87,8.25,66.58,66.76,0.18,0.9847,Blushed,Blushed
+scene_17.jpg,4,67.55,69.77,2.22,66.9,67.43,0.53,0.9923,Green,Green
+scene_17.jpg,3,78.12,78.77,0.65,76.56,77.08,0.52,0.9891,Blushed,Blushed
+scene_17.jpg,1,77.32,77.45,0.13,72.95,73.18,0.23,0.9935,Partial blush,Partial blush
+scene_17.jpg,2,87.15,89.14,1.99,85.16,86.13,0.97,0.9902,Partial blush,Partial blush
+scene_18.jpg,4,65.63,77.68,12.05,64.57,65.04,0.47,0.9864,Full red,Blushed
+scene_18.jpg,1,73.62,85.11,11.49,72.99,73.77,0.78,0.9904,Full red,Blushed
+scene_18.jpg,2,66.74,73.28,6.54,64.28,65.22,0.94,0.9902,Green,Green
+scene_18.jpg,3,83.26,84.44,1.18,80.69,81.55,0.86,0.9914,Partial blush,Partial blush
+scene_19.jpg,2,84.48,97.13,12.65,83.01,84.37,1.36,0.9909,Green,Green
+scene_19.jpg,1,73.44,78.11,4.67,70.16,73.13,2.97,0.9897,Green,Green
+scene_19.jpg,3,87.29,89.38,2.09,86.77,86.56,-0.21,0.9932,Partial blush,Partial blush

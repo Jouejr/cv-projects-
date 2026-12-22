@@ -1,0 +1,13 @@
+numpy
+pandas
+opencv-python
+scikit-image
+scikit-learn
+matplotlib
+joblib
+pillow
+torch>=2.1
+torchvision>=0.16
+datasets>=2.18
+gradio>=4.44
+pytest

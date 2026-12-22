@@ -1,0 +1,68 @@
+{
+  "data": "synthetic, ripeness check",
+  "calibration": "calib/synthetic_estimated.npz",
+  "results": {
+    "homography|grabcut|spheroid": {
+      "gt_fruit": 108,
+      "pred_fruit": 108,
+      "matched": 108,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 0.40800518227117455,
+        "bias_mm": 0.39767587186888065,
+        "RMSE_mm": 0.467609143651801,
+        "MAPE_%": 1.1069026346182707,
+        "max_abs_mm": 1.122707898241437,
+        "within_1mm_%": 96.29629629629629,
+        "within_2mm_%": 100.0
+      },
+      "width": {
+        "MAE_mm": 0.34930528254578475,
+        "bias_mm": 0.3470282006413092,
+        "RMSE_mm": 0.38180370174103867,
+        "MAPE_%": 1.737132479842201,
+        "max_abs_mm": 0.8416972085804098,
+        "within_1mm_%": 100.0,
+        "within_2mm_%": 100.0
+      },
+      "size_class_acc_%": 97.22222222222221,
+      "segmentation": {
+        "per_fruit_IoU": 0.9753338723932187,
+        "per_fruit_Dice": 0.9874877499745934,
+        "boundary_F1_1mm": 0.9999884403754565,
+        "n": 108,
+        "image_fg_IoU": 0.9768347732387082,
+        "image_fg_Dice": 0.9882765933186427
+      },
+      "ripeness_acc_%": 98.14814814814815,
+      "ripeness_confusion": {
+        "Khalal": {
+          "Khalal": 30,
+          "Kimri": 0,
+          "Rutab": 2,
+          "Tamr": 0
+        },
+        "Kimri": {
+          "Khalal": 0,
+          "Kimri": 28,
+          "Rutab": 0,
+          "Tamr": 0
+        },
+        "Rutab": {
+          "Khalal": 0,
+          "Kimri": 0,
+          "Rutab": 26,
+          "Tamr": 0
+        },
+        "Tamr": {
+          "Khalal": 0,
+          "Kimri": 0,
+          "Rutab": 0,
+          "Tamr": 22
+        }
+      }
+    }
+  }
+}

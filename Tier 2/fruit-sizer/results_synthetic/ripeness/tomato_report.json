@@ -1,0 +1,92 @@
+{
+  "data": "synthetic, ripeness check",
+  "calibration": "calib/synthetic_estimated.npz",
+  "results": {
+    "homography|grabcut|spheroid": {
+      "gt_fruit": 79,
+      "pred_fruit": 79,
+      "matched": 79,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 0.6089856066211344,
+        "bias_mm": 0.4797368539686721,
+        "RMSE_mm": 0.7329130071632001,
+        "MAPE_%": 0.9524596781088545,
+        "max_abs_mm": 1.8516196482929104,
+        "within_1mm_%": 83.54430379746836,
+        "within_2mm_%": 100.0
+      },
+      "width": {
+        "MAE_mm": 0.6091446580984146,
+        "bias_mm": 0.2807004151435616,
+        "RMSE_mm": 0.7709230173695873,
+        "MAPE_%": 0.9971387852589926,
+        "max_abs_mm": 2.789571457687771,
+        "within_1mm_%": 86.07594936708861,
+        "within_2mm_%": 98.73417721518987
+      },
+      "size_class_acc_%": 96.20253164556962,
+      "segmentation": {
+        "per_fruit_IoU": 0.988215799012541,
+        "per_fruit_Dice": 0.9940696807512894,
+        "boundary_F1_1mm": 0.9999187386928606,
+        "n": 79,
+        "image_fg_IoU": 0.9886100276989227,
+        "image_fg_Dice": 0.9942717419291501
+      },
+      "ripeness_acc_%": 93.67088607594937,
+      "ripeness_confusion": {
+        "Breaker": {
+          "Breaker": 13,
+          "Green": 3,
+          "Light red": 0,
+          "Pink": 0,
+          "Red": 0,
+          "Turning": 0
+        },
+        "Green": {
+          "Breaker": 0,
+          "Green": 15,
+          "Light red": 0,
+          "Pink": 0,
+          "Red": 0,
+          "Turning": 0
+        },
+        "Light red": {
+          "Breaker": 0,
+          "Green": 0,
+          "Light red": 10,
+          "Pink": 0,
+          "Red": 0,
+          "Turning": 0
+        },
+        "Pink": {
+          "Breaker": 0,
+          "Green": 0,
+          "Light red": 0,
+          "Pink": 11,
+          "Red": 0,
+          "Turning": 0
+        },
+        "Red": {
+          "Breaker": 0,
+          "Green": 0,
+          "Light red": 0,
+          "Pink": 0,
+          "Red": 15,
+          "Turning": 0
+        },
+        "Turning": {
+          "Breaker": 2,
+          "Green": 0,
+          "Light red": 0,
+          "Pink": 0,
+          "Red": 0,
+          "Turning": 10
+        }
+      }
+    }
+  }
+}

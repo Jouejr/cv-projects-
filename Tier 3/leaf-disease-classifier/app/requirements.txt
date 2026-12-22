@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+gradio>=4.44
+numpy
+pandas
+pillow
+opencv-python-headless
+scikit-image
+scikit-learn
+matplotlib
+joblib

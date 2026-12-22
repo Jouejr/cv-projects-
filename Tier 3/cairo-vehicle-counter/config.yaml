@@ -1,0 +1,50 @@
+# ---------- Cairo Junction Vehicle Counter & Classifier ----------
+video: data/junction.mp4          # input video (or camera index e.g. 0)
+resize_width: 960                  # frames are resized to this width (keeps aspect)
+
+# ---- Detection (Week 13: MOG2 + morphology) ----
+mog2:
+  history: 500
+  var_threshold: 25
+  detect_shadows: true             # shadows become 127 -> removed by threshold
+learning_rate: -1                  # -1 = automatic
+warmup_frames: 60                  # let the background model settle before counting
+morph:
+  open_kernel: 3
+  close_kernel: 9
+  dilate_iter: 2
+min_area: 600                      # px^2 at resize_width; tune per camera
+max_area: 120000
+roi: null                          # optional polygon [[x,y],...] to ignore sidewalks/sky
+
+# ---- Tracking ----
+tracker:
+  max_distance: 70                 # px between centroids to match
+  max_missed: 12                   # frames a track survives without a match
+
+# ---- Counting line ----
+# Two points in resized-frame coordinates. Vehicles are counted when their
+# centroid crosses this line. Run scripts/pick_points.py to choose them.
+count_line: [[80, 400], [880, 400]]
+count_direction: both              # both | down | up  (relative to line normal)
+
+# ---- Classification (Week 12: transfer-learned CNN) ----
+classifier:
+  weights: models/vehicle_cnn.pt   # if missing -> geometric fallback classifier
+  classes: [bus, car, motorcycle, truck]   # alphabetical = ImageFolder order
+  input_size: 224
+  vote_frames: 5                   # majority vote over the last N crops of a track
+
+# ---- Stretch goal: speed (Week 9 calibrated geometry) ----
+speed:
+  enabled: false
+  # 4 image points (resized-frame px) and the matching ground points (metres).
+  # e.g. corners of a lane-marking rectangle of known size.
+  image_points: [[300, 300], [660, 300], [900, 520], [60, 520]]
+  world_points: [[0, 0], [7, 0], [7, 20], [0, 20]]
+  smooth_frames: 8                 # displacement window for the speed estimate
+
+output:
+  video: outputs/annotated.mp4
+  csv: outputs/counts.csv
+  show: false

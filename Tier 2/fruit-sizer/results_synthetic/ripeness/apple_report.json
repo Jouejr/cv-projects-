@@ -1,0 +1,68 @@
+{
+  "data": "synthetic, ripeness check",
+  "calibration": "calib/synthetic_estimated.npz",
+  "results": {
+    "homography|grabcut|spheroid": {
+      "gt_fruit": 72,
+      "pred_fruit": 72,
+      "matched": 72,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 0.6935987166783606,
+        "bias_mm": 0.5236407569128139,
+        "RMSE_mm": 0.8273621044667963,
+        "MAPE_%": 0.9331162115616474,
+        "max_abs_mm": 2.5045906262104154,
+        "within_1mm_%": 77.77777777777779,
+        "within_2mm_%": 98.61111111111111
+      },
+      "width": {
+        "MAE_mm": 0.6077728243121739,
+        "bias_mm": 0.34063487213354726,
+        "RMSE_mm": 0.7258560620607383,
+        "MAPE_%": 0.8442355599825969,
+        "max_abs_mm": 1.4585149757006377,
+        "within_1mm_%": 80.55555555555556,
+        "within_2mm_%": 100.0
+      },
+      "size_class_acc_%": 95.83333333333334,
+      "segmentation": {
+        "per_fruit_IoU": 0.9898451358910046,
+        "per_fruit_Dice": 0.9948947780824587,
+        "boundary_F1_1mm": 0.999616093545802,
+        "n": 72,
+        "image_fg_IoU": 0.9900792186733858,
+        "image_fg_Dice": 0.9950145504530967
+      },
+      "ripeness_acc_%": 100.0,
+      "ripeness_confusion": {
+        "Blushed": {
+          "Blushed": 15,
+          "Full red": 0,
+          "Green": 0,
+          "Partial blush": 0
+        },
+        "Full red": {
+          "Blushed": 0,
+          "Full red": 15,
+          "Green": 0,
+          "Partial blush": 0
+        },
+        "Green": {
+          "Blushed": 0,
+          "Full red": 0,
+          "Green": 17,
+          "Partial blush": 0
+        },
+        "Partial blush": {
+          "Blushed": 0,
+          "Full red": 0,
+          "Green": 0,
+          "Partial blush": 25
+        }
+      }
+    }
+  }
+}

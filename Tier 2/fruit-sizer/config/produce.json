@@ -1,0 +1,148 @@
+{
+  "_note": "Size thresholds are example grading bands for the project; edit them to match whatever market or export standard you grade against. height_ratio = resting height / width (vertical semi-axis c = height_ratio * b) used by the 3-D spheroid correction. size_metric is any Measurement field: length_mm, width_mm, equiv_diameter_mm, area_mm2, volume_cm3.",
+  "tomato": {
+    "display": "Tomato",
+    "size_metric": "width_mm",
+    "size_classes": [
+      {
+        "name": "Small",
+        "max": 57
+      },
+      {
+        "name": "Medium",
+        "min": 57,
+        "max": 64
+      },
+      {
+        "name": "Large",
+        "min": 64,
+        "max": 73
+      },
+      {
+        "name": "Extra large",
+        "min": 73
+      }
+    ],
+    "ripeness": {
+      "method": "tomato_usda",
+      "turned_frac_thresholds": [
+        0.1,
+        0.3,
+        0.6,
+        0.9
+      ],
+      "green_max_turned": 0.006,
+      "red_max_hue": 55,
+      "turned_max_hue": 75,
+      "green_min_hue": 100,
+      "min_chroma": 18,
+      "brown_max_L": 30
+    },
+    "height_ratio": 0.9,
+    "density_g_cm3": 0.98,
+    "min_area_mm2": 600
+  },
+  "date": {
+    "display": "Date (palm fruit)",
+    "size_metric": "length_mm",
+    "size_classes": [
+      {
+        "name": "Small",
+        "max": 30
+      },
+      {
+        "name": "Medium",
+        "min": 30,
+        "max": 38
+      },
+      {
+        "name": "Large",
+        "min": 38,
+        "max": 45
+      },
+      {
+        "name": "Jumbo",
+        "min": 45
+      }
+    ],
+    "ripeness": {
+      "method": "date_palm",
+      "brown_frac_thresholds": [
+        0.15,
+        0.85
+      ],
+      "red_max_hue": 55,
+      "green_min_hue": 100,
+      "min_chroma": 15,
+      "brown_max_L": 42
+    },
+    "height_ratio": 1.0,
+    "density_g_cm3": 1.25,
+    "min_area_mm2": 150
+  },
+  "apple": {
+    "display": "Apple",
+    "size_metric": "width_mm",
+    "size_classes": [
+      {
+        "name": "Small",
+        "max": 65
+      },
+      {
+        "name": "Medium",
+        "min": 65,
+        "max": 75
+      },
+      {
+        "name": "Large",
+        "min": 75,
+        "max": 85
+      },
+      {
+        "name": "Extra large",
+        "min": 85
+      }
+    ],
+    "height_ratio": 0.9,
+    "density_g_cm3": 0.85,
+    "min_area_mm2": 800,
+    "ripeness": {
+      "method": "apple_blush",
+      "blush_frac_thresholds": [
+        0.1,
+        0.5,
+        0.85
+      ],
+      "red_max_hue": 55,
+      "turned_max_hue": 75,
+      "green_min_hue": 100,
+      "min_chroma": 18,
+      "brown_max_L": 30
+    }
+  },
+  "generic": {
+    "display": "Produce",
+    "size_metric": "equiv_diameter_mm",
+    "size_classes": [
+      {
+        "name": "Small",
+        "max": 40
+      },
+      {
+        "name": "Medium",
+        "min": 40,
+        "max": 70
+      },
+      {
+        "name": "Large",
+        "min": 70
+      }
+    ],
+    "ripeness": {
+      "method": "generic_hue"
+    },
+    "height_ratio": 1.0,
+    "density_g_cm3": 1.0,
+    "min_area_mm2": 100
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "data": "synthetic, ruler reference (scale only)",
+  "calibration": "calib/synthetic_estimated.npz",
+  "results": {
+    "scale|otsu|none": {
+      "gt_fruit": 38,
+      "pred_fruit": 40,
+      "matched": 38,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 95.0,
+      "length": {
+        "MAE_mm": 10.139721356338143,
+        "bias_mm": 10.108777465499747,
+        "RMSE_mm": 11.850141025917454,
+        "MAPE_%": 15.813594741299312,
+        "max_abs_mm": 34.26793331393152,
+        "within_1mm_%": 2.631578947368421,
+        "within_2mm_%": 2.631578947368421
+      },
+      "width": {
+        "MAE_mm": 9.414608723543841,
+        "bias_mm": 7.304595739749684,
+        "RMSE_mm": 11.05321255594475,
+        "MAPE_%": 15.59137455268865,
+        "max_abs_mm": 29.5267766752919,
+        "within_1mm_%": 0.0,
+        "within_2mm_%": 2.631578947368421
+      },
+      "size_class_acc_%": 50.0,
+      "segmentation": {
+        "per_fruit_IoU": 0.9519697747702445,
+        "per_fruit_Dice": 0.9727047793200662,
+        "boundary_F1_1mm": 0.9631603512665304,
+        "n": 38,
+        "image_fg_IoU": 0.944354940431138,
+        "image_fg_Dice": 0.970790526294939
+      }
+    },
+    "scale|grabcut|none": {
+      "gt_fruit": 38,
+      "pred_fruit": 40,
+      "matched": 38,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 95.0,
+      "length": {
+        "MAE_mm": 9.75979786814091,
+        "bias_mm": 9.678448412105796,
+        "RMSE_mm": 11.444160920460543,
+        "MAPE_%": 15.22636494110513,
+        "max_abs_mm": 33.28829275434691,
+        "within_1mm_%": 0.0,
+        "within_2mm_%": 2.631578947368421
+      },
+      "width": {
+        "MAE_mm": 8.970070301170397,
+        "bias_mm": 6.796242329550593,
+        "RMSE_mm": 10.672093875933736,
+        "MAPE_%": 14.871109852486377,
+        "max_abs_mm": 28.641211896269667,
+        "within_1mm_%": 2.631578947368421,
+        "within_2mm_%": 2.631578947368421
+      },
+      "size_class_acc_%": 52.63157894736842,
+      "segmentation": {
+        "per_fruit_IoU": 0.9623400712071075,
+        "per_fruit_Dice": 0.9779790554224674,
+        "boundary_F1_1mm": 0.9674944901242545,
+        "n": 38,
+        "image_fg_IoU": 0.9545834927115567,
+        "image_fg_Dice": 0.9761245330612738
+      }
+    }
+  }
+}

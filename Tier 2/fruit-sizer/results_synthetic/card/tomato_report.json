@@ -1,0 +1,251 @@
+{
+  "data": "synthetic, ID-1 card reference",
+  "calibration": "calib/synthetic_estimated.npz",
+  "results": {
+    "scale|grabcut|none": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 8.732375991884265,
+        "bias_mm": 5.7417068920248315,
+        "RMSE_mm": 12.368774818120912,
+        "MAPE_%": 13.65608846548844,
+        "max_abs_mm": 30.34561292619334,
+        "within_1mm_%": 10.81081081081081,
+        "within_2mm_%": 32.432432432432435
+      },
+      "width": {
+        "MAE_mm": 8.177475948769032,
+        "bias_mm": 5.243414765951715,
+        "RMSE_mm": 11.591901719331277,
+        "MAPE_%": 13.57495360104447,
+        "max_abs_mm": 28.594417781182052,
+        "within_1mm_%": 18.91891891891892,
+        "within_2mm_%": 29.72972972972973
+      },
+      "size_class_acc_%": 59.45945945945946,
+      "segmentation": {
+        "per_fruit_IoU": 0.9901624233762687,
+        "per_fruit_Dice": 0.9950538260105348,
+        "boundary_F1_1mm": 0.9990195749147206,
+        "n": 37,
+        "image_fg_IoU": 0.9905842013014835,
+        "image_fg_Dice": 0.995268743256991
+      }
+    },
+    "homography|otsu|none": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 8.44349374015647,
+        "bias_mm": 8.44349374015647,
+        "RMSE_mm": 9.481767558358893,
+        "MAPE_%": 12.751789582845305,
+        "max_abs_mm": 22.038381132397703,
+        "within_1mm_%": 0.0,
+        "within_2mm_%": 0.0
+      },
+      "width": {
+        "MAE_mm": 5.823179323069936,
+        "bias_mm": 5.823179323069936,
+        "RMSE_mm": 6.376161914444935,
+        "MAPE_%": 9.342394489171646,
+        "max_abs_mm": 13.22327582028619,
+        "within_1mm_%": 2.7027027027027026,
+        "within_2mm_%": 5.405405405405405
+      },
+      "size_class_acc_%": 51.35135135135135,
+      "segmentation": {
+        "per_fruit_IoU": 0.9788158427713087,
+        "per_fruit_Dice": 0.989151757218892,
+        "boundary_F1_1mm": 0.9890716811860985,
+        "n": 37,
+        "image_fg_IoU": 0.9808321373655542,
+        "image_fg_Dice": 0.9903008443707378
+      }
+    },
+    "homography|grabcut|none": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 8.254493777769609,
+        "bias_mm": 8.254493777769609,
+        "RMSE_mm": 9.314377331894953,
+        "MAPE_%": 12.46032169663933,
+        "max_abs_mm": 21.672969532202075,
+        "within_1mm_%": 0.0,
+        "within_2mm_%": 0.0
+      },
+      "width": {
+        "MAE_mm": 5.621233948094492,
+        "bias_mm": 5.621233948094492,
+        "RMSE_mm": 6.156069654242449,
+        "MAPE_%": 9.012466201287882,
+        "max_abs_mm": 13.13037343248817,
+        "within_1mm_%": 2.7027027027027026,
+        "within_2mm_%": 5.405405405405405
+      },
+      "size_class_acc_%": 54.054054054054056,
+      "segmentation": {
+        "per_fruit_IoU": 0.9844363678311275,
+        "per_fruit_Dice": 0.9920271654334474,
+        "boundary_F1_1mm": 0.9920349677065893,
+        "n": 37,
+        "image_fg_IoU": 0.9860135313720558,
+        "image_fg_Dice": 0.9929420590763918
+      }
+    },
+    "homography|otsu|scale": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 3.1987048864583265,
+        "bias_mm": 3.1987048864583265,
+        "RMSE_mm": 4.359136390632242,
+        "MAPE_%": 4.919871726865786,
+        "max_abs_mm": 11.412129095092155,
+        "within_1mm_%": 32.432432432432435,
+        "within_2mm_%": 51.35135135135135
+      },
+      "width": {
+        "MAE_mm": 1.31983251247449,
+        "bias_mm": 1.0574917851476617,
+        "RMSE_mm": 1.7592062541899869,
+        "MAPE_%": 2.2481103674783016,
+        "max_abs_mm": 5.144982299804688,
+        "within_1mm_%": 51.35135135135135,
+        "within_2mm_%": 75.67567567567568
+      },
+      "size_class_acc_%": 81.08108108108108,
+      "segmentation": {
+        "per_fruit_IoU": 0.9788158427713087,
+        "per_fruit_Dice": 0.989151757218892,
+        "boundary_F1_1mm": 0.9890716811860985,
+        "n": 37,
+        "image_fg_IoU": 0.9808321373655542,
+        "image_fg_Dice": 0.9903008443707378
+      }
+    },
+    "homography|grabcut|scale": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 3.0236651573182334,
+        "bias_mm": 3.0236651573182334,
+        "RMSE_mm": 4.223008504762085,
+        "MAPE_%": 4.653177620292602,
+        "max_abs_mm": 10.843049171110408,
+        "within_1mm_%": 43.24324324324324,
+        "within_2mm_%": 54.054054054054056
+      },
+      "width": {
+        "MAE_mm": 1.146483333128514,
+        "bias_mm": 0.8860371788498651,
+        "RMSE_mm": 1.59570737429859,
+        "MAPE_%": 1.9571587440877078,
+        "max_abs_mm": 4.765432579748868,
+        "within_1mm_%": 62.16216216216216,
+        "within_2mm_%": 75.67567567567568
+      },
+      "size_class_acc_%": 81.08108108108108,
+      "segmentation": {
+        "per_fruit_IoU": 0.9845006547747301,
+        "per_fruit_Dice": 0.99206734570773,
+        "boundary_F1_1mm": 0.9920476594596214,
+        "n": 37,
+        "image_fg_IoU": 0.9861178129473804,
+        "image_fg_Dice": 0.9929957331402679
+      }
+    },
+    "homography|otsu|spheroid": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 0.8808444271009106,
+        "bias_mm": 0.8118990182907501,
+        "RMSE_mm": 1.3621806948546287,
+        "MAPE_%": 1.4413988817379093,
+        "max_abs_mm": 6.051501066700908,
+        "within_1mm_%": 81.08108108108108,
+        "within_2mm_%": 94.5945945945946
+      },
+      "width": {
+        "MAE_mm": 1.0161158332035485,
+        "bias_mm": 0.27001143710302666,
+        "RMSE_mm": 1.7168887972999054,
+        "MAPE_%": 1.6946359616125444,
+        "max_abs_mm": 7.955645274950648,
+        "within_1mm_%": 81.08108108108108,
+        "within_2mm_%": 86.48648648648648
+      },
+      "size_class_acc_%": 94.5945945945946,
+      "segmentation": {
+        "per_fruit_IoU": 0.9788158427713087,
+        "per_fruit_Dice": 0.989151757218892,
+        "boundary_F1_1mm": 0.9890716811860985,
+        "n": 37,
+        "image_fg_IoU": 0.9808321373655542,
+        "image_fg_Dice": 0.9903008443707378
+      }
+    },
+    "homography|grabcut|spheroid": {
+      "gt_fruit": 37,
+      "pred_fruit": 37,
+      "matched": 37,
+      "failed_images": 0,
+      "recall_%": 100.0,
+      "precision_%": 100.0,
+      "length": {
+        "MAE_mm": 0.686706521220149,
+        "bias_mm": 0.560962713898291,
+        "RMSE_mm": 1.2142940448341064,
+        "MAPE_%": 1.1346427082356465,
+        "max_abs_mm": 5.854464462790922,
+        "within_1mm_%": 91.8918918918919,
+        "within_2mm_%": 94.5945945945946
+      },
+      "width": {
+        "MAE_mm": 0.9529552954595636,
+        "bias_mm": 0.08216858260910563,
+        "RMSE_mm": 1.7945110835994242,
+        "MAPE_%": 1.570392366589525,
+        "max_abs_mm": 8.633170551860616,
+        "within_1mm_%": 83.78378378378379,
+        "within_2mm_%": 89.1891891891892
+      },
+      "size_class_acc_%": 94.5945945945946,
+      "segmentation": {
+        "per_fruit_IoU": 0.984704075223875,
+        "per_fruit_Dice": 0.9921605921627776,
+        "boundary_F1_1mm": 0.9920110004078015,
+        "n": 37,
+        "image_fg_IoU": 0.9864041891060312,
+        "image_fg_Dice": 0.9931387409877527
+      }
+    }
+  }
+}

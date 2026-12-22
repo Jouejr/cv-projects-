@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/*.mp4
+data/unlabeled/
+outputs/*
+!outputs/.gitkeep
+models/*.pt
+.venv/
