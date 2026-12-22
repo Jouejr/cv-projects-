@@ -9,6 +9,7 @@ Put a bank card, student ID or any ID-1 card (85.6 x 54 mm) flat in the
 photo for the most reliable scale. Take the photo from straight above.
 """
 import argparse
+import glob
 import json
 from pathlib import Path
 
@@ -28,7 +29,9 @@ def main():
     ap.add_argument("--json", action="store_true", help="also save the result as JSON")
     a = ap.parse_args()
 
-    for p in a.photos:
+    # Windows shells pass photos/*.jpg through unexpanded, so expand it here
+    photos = [f for p in a.photos for f in (sorted(glob.glob(p)) or [p])]
+    for p in photos:
         img = cv2.imread(p)
         if img is None:
             print(f"{p}: cannot read")

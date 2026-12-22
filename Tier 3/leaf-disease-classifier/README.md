@@ -55,8 +55,8 @@ MODEL_CARD.md
 ## Setup
 
 ```bash
-git clone https://github.com/<your-user>/leaf-disease-classifier.git
-cd leaf-disease-classifier
+git clone https://github.com/Jouejr/cv-projects-.git
+cd "cv-projects-/Tier 3/leaf-disease-classifier"
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m pytest                                        # 15 tests, offline, ~20 s
@@ -143,7 +143,7 @@ bash scripts/build_space.sh       # creates ./space; push it to a free Gradio Sp
 ```
 Upload a leaf photo to get the top-3 classes with confidence, a short note on the class, a warning to retake the photo when confidence is low, and the disclaimer.
 
-Live demo: `https://huggingface.co/spaces/<your-user>/leaf-disease-classifier`
+The demo is not online yet, because the model has to be trained first.
 
 ## Timeline (2–3 people, ~6–8 weeks)
 

@@ -1,0 +1,21 @@
+# Everything needed to run all ten projects and their tests (Python 3.12 or newer).
+# Each project also has its own requirements.txt if you only want one of them.
+opencv-python==5.0.0.93
+numpy==2.5.3
+Pillow==13.0.0
+matplotlib==3.11.2
+pypdf==6.17.0
+pytesseract==0.3.13
+pytest==9.1.1
+scipy==1.18.1
+# gradio==6.33.0     # only for the web demos of #1 and #13 (app.py)
+# datasets           # only to download PlantVillage for #13
+
+# Tier 3 projects only (PyTorch is a large download)
+torch==2.16.0
+torchvision==0.29.2
+pandas==3.1.2
+scikit-learn==1.10.0
+scikit-image==0.26.0
+joblib==1.6.0
+PyYAML==6.0.5

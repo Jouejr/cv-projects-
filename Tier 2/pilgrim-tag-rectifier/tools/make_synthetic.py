@@ -32,7 +32,7 @@ def _font(path, size):
     try:
         return ImageFont.truetype(path, size)
     except OSError:
-        return ImageFont.load_default()
+        return ImageFont.load_default(size)   # no DejaVu (Windows, macOS): Pillow's own font, same size
 
 
 def make_card(kind, rng):
